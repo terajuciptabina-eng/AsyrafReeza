@@ -2183,3 +2183,34 @@ input, select, textarea {
 			left:25px;
 			bottom:20px;	
 			}
+
+/* Asyraf Reeza Studio — portfolio introduction */
+#studio-intro {
+	position: relative;
+	isolation: isolate;
+	min-height: 31rem;
+	display: flex;
+	align-items: center;
+	overflow: hidden;
+	padding: 4.5rem clamp(1.5rem, 6vw, 6rem);
+	background: linear-gradient(90deg, rgba(12,16,22,0.98) 0%, rgba(12,16,22,0.91) 38%, rgba(12,16,22,0.2) 100%), url("../images/fulls/01.jpg") center 43% / cover no-repeat;
+	border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+#studio-intro .intro-copy { position: relative; z-index: 2; max-width: 43rem; }
+#studio-intro .intro-kicker { margin: 0 0 1.1rem; color: #8fd9ce; font-size: .72rem; font-weight: 600; letter-spacing: .28em; }
+#studio-intro h2 { margin: 0 0 1rem; color: #fff; font-size: clamp(2.6rem, 6vw, 5.4rem); font-weight: 600; letter-spacing: -.045em; line-height: .98; text-transform: none; }
+#studio-intro .intro-accent { color: #31d5c3; }
+#studio-intro .intro-description { max-width: 36rem; margin: 0 0 1.5rem; color: rgba(255,255,255,.86); font-size: 1.05rem; line-height: 1.65; }
+#studio-intro .intro-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 2rem; }
+#studio-intro .intro-actions a { display: inline-flex; align-items: center; gap: 1rem; min-height: 2.9rem; padding: .65rem 1.15rem; border: 1px solid rgba(255,255,255,.72); border-radius: 4px; color: #fff; font-size: .9rem; font-weight: 600; text-decoration: none; }
+#studio-intro .intro-actions a.intro-primary { border-color: #31d5c3; background: #31d5c3; color: #071715; }
+#studio-intro .intro-actions a:hover { border-color: #31d5c3; color: #31d5c3 !important; }
+#studio-intro .intro-actions a.intro-primary:hover { background: #fff; color: #071715 !important; }
+#studio-intro .intro-specialties { display: flex; flex-wrap: wrap; gap: .55rem 1.3rem; color: rgba(255,255,255,.7); font-size: .67rem; font-weight: 600; letter-spacing: .12em; }
+#studio-intro .intro-specialties span + span:before { content: "·"; margin-right: 1.3rem; color: #31d5c3; }
+@media screen and (max-width: 736px) {
+	#studio-intro { min-height: 29rem; padding: 3.5rem 1.5rem; background-position: 58% center; }
+	#studio-intro .intro-description { font-size: .95rem; }
+	#studio-intro .intro-specialties { gap: .5rem .8rem; font-size: .6rem; }
+	#studio-intro .intro-specialties span + span:before { margin-right: .8rem; }
+}
