@@ -2544,3 +2544,66 @@ body { padding-bottom: 4.4rem !important; }
 	#footer .about-logo-cell:nth-child(2) img { max-height: 2.15rem; }
 	#footer .about-card:hover { transform: none; }
 }
+
+
+/* Clickable partner marks and Teraju digital product showcase */
+#footer .about-logo-cell {
+	text-decoration: none;
+	border: 0;
+	border-radius: 6px;
+	transition: background .2s ease, transform .2s ease;
+}
+#footer .about-logo-cell:hover {
+	background: rgba(113,215,200,.08);
+	transform: translateY(-2px);
+}
+#footer .about-products { grid-column: 1 / -1; }
+#footer .about-product-list {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: .75rem;
+	margin: 1.25rem 0 1rem;
+}
+#footer .about-product {
+	display: grid;
+	grid-template-columns: 2rem minmax(0,1fr) 1rem;
+	align-items: start;
+	gap: .7rem;
+	min-width: 0;
+	padding: 1rem;
+	background: rgba(5,10,15,.28);
+	border: 1px solid rgba(255,255,255,.1);
+	border-radius: 8px;
+	text-decoration: none;
+	transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+#footer .about-product:hover {
+	background: rgba(113,215,200,.07);
+	border-color: rgba(113,215,200,.4);
+	transform: translateY(-2px);
+}
+#footer .about-product-index {
+	color: #71d7c8;
+	font-size: .72rem;
+	font-weight: 700;
+	letter-spacing: .08em;
+}
+#footer .about-product strong {
+	display: block;
+	color: #f3f6f8;
+	font-size: .82rem;
+	letter-spacing: .035em;
+}
+#footer .about-product small {
+	display: block;
+	margin-top: .35rem;
+	color: #aeb9c3;
+	font-size: .75rem;
+	line-height: 1.6;
+}
+#footer .about-product-arrow { color: #71d7c8; font-size: .9rem; }
+@media screen and (max-width: 736px) {
+	#footer .about-products { grid-column: auto; }
+	#footer .about-product-list { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+	#footer .about-product { padding: .9rem; }
+}
