@@ -2607,3 +2607,60 @@ body { padding-bottom: 4.4rem !important; }
 	#footer .about-product-list { grid-template-columns: minmax(0,1fr); gap: .55rem; }
 	#footer .about-product { padding: .9rem; }
 }
+
+
+/* Digital product portfolio — editorial project directory */
+#footer .about-products { grid-column: 1 / -1; }
+#footer .about-products > p:not(.about-label):not(.about-products-note) {
+	max-width: 58rem;
+	margin-bottom: 1.35rem;
+}
+#footer .about-product-list {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: .8rem;
+}
+#footer .about-product {
+	min-height: 7.4rem;
+	grid-template-columns: 2rem minmax(0,1fr);
+	align-content: start;
+	padding: 1.15rem 1.25rem;
+}
+#footer .about-product-index { padding-top: .1rem; }
+#footer .about-product strong {
+	font-size: .86rem;
+	letter-spacing: .08em;
+}
+#footer .about-product small {
+	font-size: .79rem;
+	line-height: 1.65;
+}
+#footer .about-product em {
+	display: inline-block;
+	margin-top: .65rem;
+	color: #71d7c8;
+	font-size: .68rem;
+	font-style: normal;
+	font-weight: 700;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+#footer .about-product-unlinked {
+	cursor: default;
+	opacity: .86;
+}
+#footer .about-product-unlinked:hover {
+	background: rgba(5,10,15,.28);
+	border-color: rgba(255,255,255,.1);
+	transform: none;
+}
+#footer .about-products-note {
+	margin: .75rem 0 0;
+	color: #7f8b96;
+	font-size: .72rem;
+	letter-spacing: .025em;
+}
+@media screen and (max-width: 736px) {
+	#footer .about-product-list { grid-template-columns: minmax(0,1fr); gap: .6rem; }
+	#footer .about-product { min-height: 0; padding: 1rem; }
+	#footer .about-products > p:not(.about-label):not(.about-products-note) { font-size: .86rem; }
+}
