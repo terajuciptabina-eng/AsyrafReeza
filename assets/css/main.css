@@ -2355,7 +2355,7 @@ body { padding-bottom: 4.4rem !important; }
 	line-height: 1.5;
 }
 #studio-bottom-bar .studio-original-typewriter {
-	display: block;
+	display: inline-block;
 	box-sizing: content-box;
 	width: 0;
 	max-width: 100%;
@@ -2364,7 +2364,7 @@ body { padding-bottom: 4.4rem !important; }
 	vertical-align: bottom;
 	border-right: 2px solid rgba(255,255,255,.8);
 	padding-right: 3px;
-	animation: original-studio-typewriter 8s steps(66, end) .4s infinite, original-studio-caret .65s step-end infinite;
+	animation: original-studio-typewriter 5s steps(62, end) .2s infinite, original-studio-caret .65s step-end infinite;
 }
 #studio-bottom-bar .studio-original-typewriter a {
 	color: #fff;
@@ -2372,8 +2372,8 @@ body { padding-bottom: 4.4rem !important; }
 	font-weight: 600;
 }
 @keyframes original-studio-typewriter {
-	0%, 5% { width: 0; }
-	62%, 82% { width: 100%; }
+	0%, 4% { width: 0; }
+	48%, 68% { width: 32em; }
 	100% { width: 0; }
 }
 @keyframes original-studio-caret {
@@ -2385,6 +2385,6 @@ body { padding-bottom: 4.4rem !important; }
 	#studio-bottom-bar { min-height: 4.5rem; gap: .85rem; padding: .6rem .9rem; }
 	#studio-bottom-bar .studio-bottom-brand { font-size: .67rem; }
 	#studio-bottom-bar .studio-bottom-tagline { font-size: .65rem; }
-	#studio-bottom-bar .studio-original-typewriter { white-space: nowrap; max-width: 100%; animation: original-studio-typewriter 8s steps(66, end) .4s infinite, original-studio-caret .65s step-end infinite; }
+	#studio-bottom-bar .studio-original-typewriter { white-space: nowrap; max-width: 100%; animation: original-studio-typewriter 5s steps(62, end) .2s infinite, original-studio-caret .65s step-end infinite; }
 }
 
