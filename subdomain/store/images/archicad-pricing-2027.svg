@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Graphisoft Archicad Pricing — Asyraf Reeza Studio</title>
+<desc id="desc">Archicad Studio RM 8,799 per licence per year. Archicad Collaborate RM 10,351 per licence per year. Offer valid until 31 March 2027. Perpetual Softkey Licence Version 30 RM 25,888 per licence, while stock lasts.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071522"/><stop offset=".55" stop-color="#102b3b"/><stop offset="1" stop-color="#06101a"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#53f5ed"/><stop offset="1" stop-color="#00a9bd"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#ffe58a"/><stop offset="1" stop-color="#d89b24"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#7cd9ec" stop-opacity=".48"/><stop offset="1" stop-color="#112c3e" stop-opacity=".12"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5ccce2" stroke-opacity=".12" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="1500" fill="url(#bg)"/><rect width="1200" height="1500" fill="url(#grid)"/>
+<g opacity=".9" transform="translate(620 120)">
+ <path d="M40 440L330 180 580 300 580 900 40 900Z" fill="url(#glass)" stroke="#9beaff" stroke-width="3"/>
+ <path d="M330 180V900M455 240V900M40 440L580 300M40 585L580 445M40 735L580 595" fill="none" stroke="#b4efff" stroke-opacity=".55" stroke-width="2"/>
+ <path d="M330 180L490 45 735 160 580 300" fill="none" stroke="#b4efff" stroke-width="3"/>
+ <path d="M490 45V690M610 102V760M735 160V900M580 300L735 160" fill="none" stroke="#63d8f1" stroke-opacity=".7" stroke-width="2"/>
+ <path d="M-30 900L330 650 735 900M-30 760L330 510 735 760" fill="none" stroke="#6fd8f0" stroke-opacity=".4" stroke-width="2"/>
+ <path d="M90 485H285V880H90ZM365 360H535V880H365Z" fill="#071722" fill-opacity=".45" stroke="#c0f2ff" stroke-opacity=".55" stroke-width="2"/>
+ <path d="M110 505H265V620H110ZM110 650H265V860H110ZM385 385H515V510H385ZM385 540H515V860H385Z" fill="#8bd8e8" fill-opacity=".12" stroke="#a9edff" stroke-opacity=".35"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="76" y="105" fill="#fff" font-size="31" letter-spacing="7" font-weight="700">ASYRAF REEZA STUDIO</text>
+ <path d="M76 140H1124" stroke="#4de6e9" stroke-width="3"/>
+ <text x="76" y="245" fill="#fff" font-size="76" font-weight="800" letter-spacing="-2">GRAPHISOFT</text>
+ <text x="76" y="335" fill="url(#cyan)" font-size="104" font-weight="900" letter-spacing="-4">ARCHICAD</text>
+ <text x="80" y="390" fill="#d8e9f1" font-size="31" letter-spacing="2">PROFESSIONAL BIM SOFTWARE</text>
+ <text x="80" y="465" fill="#83f5f0" font-size="22" font-weight="700" letter-spacing="4">ANNUAL SUBSCRIPTION</text>
+ <rect x="70" y="505" width="500" height="260" rx="22" fill="#091b29" stroke="#73e8ed" stroke-width="2"/>
+ <rect x="600" y="505" width="530" height="260" rx="22" fill="#091b29" stroke="#73e8ed" stroke-width="2"/>
+ <text x="105" y="575" fill="#fff" font-size="35" font-weight="700">ARCHICAD STUDIO</text>
+ <text x="105" y="675" fill="url(#cyan)" font-size="66" font-weight="800">RM 8,799</text>
+ <text x="108" y="720" fill="#dcebf2" font-size="25">per licence / year</text>
+ <text x="635" y="575" fill="#fff" font-size="35" font-weight="700">ARCHICAD COLLABORATE</text>
+ <text x="635" y="675" fill="url(#cyan)" font-size="66" font-weight="800">RM 10,351</text>
+ <text x="638" y="720" fill="#dcebf2" font-size="25">per licence / year</text>
+ <rect x="70" y="805" width="1060" height="90" rx="12" fill="url(#cyan)"/>
+ <text x="600" y="863" text-anchor="middle" fill="#06202b" font-size="34" font-weight="800" letter-spacing="1">OFFER VALID UNTIL 31 MARCH 2027</text>
+ <rect x="70" y="950" width="1060" height="340" rx="26" fill="#0a1b28" stroke="url(#gold)" stroke-width="4"/>
+ <text x="110" y="1030" fill="#ffe08a" font-size="25" font-weight="800" letter-spacing="4">LIMITED AVAILABILITY</text>
+ <text x="110" y="1095" fill="#fff" font-size="43" font-weight="800">PERPETUAL SOFTKEY LICENCE</text>
+ <text x="110" y="1150" fill="#c8e0e9" font-size="31">VERSION 30</text>
+ <text x="110" y="1230" fill="url(#gold)" font-size="77" font-weight="900">RM 25,888</text>
+ <text x="735" y="1230" fill="#fff" font-size="28">per licence</text>
+ <rect x="750" y="995" width="330" height="65" rx="9" fill="url(#gold)"/>
+ <text x="915" y="1038" text-anchor="middle" fill="#211a08" font-size="24" font-weight="900">WHILE STOCK LASTS</text>
+ <text x="600" y="1370" text-anchor="middle" fill="#fff" font-size="29" font-weight="700" letter-spacing="5">ASYRAF REEZA STUDIO  |  ONLINE STORE</text>
+ <text x="600" y="1420" text-anchor="middle" fill="#9bb8c6" font-size="20">For enquiries: sales@asyrafreeza.com</text>
+</g></svg>
