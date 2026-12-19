@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Asyraf Reeza Studio",
+  "short_name": "Asyraf Studio",
+  "description": "Asyraf Reeza Studio web application",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#242629",
+  "theme_color": "#242629",
+  "icons": [
+    {
+      "src": "/app-icons/asyrafreeza.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
