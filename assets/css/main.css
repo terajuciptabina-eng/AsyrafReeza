@@ -2193,7 +2193,7 @@ input, select, textarea {
 	align-items: center;
 	overflow: hidden;
 	padding: 4.5rem clamp(1.5rem, 6vw, 6rem);
-	background: linear-gradient(90deg, rgba(12,16,22,0.98) 0%, rgba(12,16,22,0.91) 38%, rgba(12,16,22,0.2) 100%), url("../images/fulls/01.jpg") center 43% / cover no-repeat;
+	background: linear-gradient(90deg, rgba(12,16,22,0.98) 0%, rgba(12,16,22,0.91) 38%, rgba(12,16,22,0.2) 100%), url("../../images/fulls/01.jpg") center 43% / cover no-repeat;
 	border-bottom: 1px solid rgba(255,255,255,0.12);
 }
 #studio-intro .intro-copy { position: relative; z-index: 2; max-width: 43rem; }
