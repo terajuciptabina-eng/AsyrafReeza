@@ -1,0 +1,7 @@
+@charlet "UTF-8";
+/* CSS Document */
+
+img, object{
+	max-height: 90%;
+	max-width: 90%
+}
