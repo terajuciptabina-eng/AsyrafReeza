@@ -2664,3 +2664,90 @@ body { padding-bottom: 4.4rem !important; }
 	#footer .about-product { min-height: 0; padding: 1rem; }
 	#footer .about-products > p:not(.about-label):not(.about-products-note) { font-size: .86rem; }
 }
+
+
+/* Final About alignment: restore the original studio mark and balance project cards */
+#footer .about-ventures .about-logos {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: center;
+	justify-items: center;
+	gap: 1.25rem;
+	min-height: 7.25rem;
+	padding: 1.1rem 1.4rem;
+	background: rgba(5,10,15,.3);
+	border: 1px solid rgba(255,255,255,.1);
+	border-radius: 8px;
+}
+#footer .about-ventures .about-logo-cell {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	min-width: 0;
+	min-height: 4.8rem;
+	padding: .35rem;
+	border: 0;
+	background: transparent;
+}
+#footer .about-ventures .about-logo-cell img {
+	display: block;
+	width: auto;
+	height: auto;
+	max-width: 100%;
+	max-height: 3.1rem;
+	object-fit: contain;
+	object-position: center;
+	margin: 0;
+}
+#footer .about-ventures .about-logo-cell:first-child img {
+	max-width: 94%;
+	max-height: 4.15rem;
+}
+#footer .about-ventures .about-logo-cell:nth-child(2) img { max-height: 2.7rem; }
+#footer .about-ventures .about-logo-cell:nth-child(3) img { max-height: 3.15rem; }
+
+#footer .about-products .about-product-list {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: stretch;
+	gap: .85rem;
+}
+#footer .about-products .about-product {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 8.4rem;
+	align-content: start;
+}
+#footer .about-products .about-product:nth-child(7) {
+	grid-column: 2;
+}
+@media screen and (max-width: 980px) {
+	#footer .about-products .about-product-list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	#footer .about-products .about-product:nth-child(7) {
+		grid-column: 1 / -1;
+		width: calc(50% - .425rem);
+		justify-self: center;
+	}
+}
+@media screen and (max-width: 736px) {
+	#footer .about-ventures .about-logos {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: .4rem;
+		min-height: 5.7rem;
+		padding: .65rem .45rem;
+	}
+	#footer .about-ventures .about-logo-cell { min-height: 3.9rem; padding: .15rem; }
+	#footer .about-ventures .about-logo-cell:first-child img { max-height: 3.1rem; }
+	#footer .about-ventures .about-logo-cell:nth-child(2) img { max-height: 2.1rem; }
+	#footer .about-ventures .about-logo-cell:nth-child(3) img { max-height: 2.5rem; }
+	#footer .about-products .about-product-list { grid-template-columns: minmax(0,1fr); gap: .6rem; }
+	#footer .about-products .about-product,
+	#footer .about-products .about-product:nth-child(7) {
+		grid-column: auto;
+		width: 100%;
+		min-height: 0;
+	}
+}
