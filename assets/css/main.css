@@ -2272,3 +2272,41 @@ body.is-preload #header { transform: none !important; }
 	#header .studio-brand-name { font-size: .68rem; }
 	#header nav > ul > li a { padding: .55rem .25rem !important; font-size: .56rem; }
 }
+
+
+/* Original animated Archicad credit — restored within the hero */
+#studio-intro .intro-archicad-line {
+	margin: 1.15rem 0 0;
+	color: rgba(255,255,255,.72);
+	font-size: .76rem;
+	letter-spacing: .045em;
+	line-height: 1.6;
+}
+#studio-intro .intro-typewriter {
+	display: inline-block;
+	max-width: 100%;
+	overflow: hidden;
+	white-space: nowrap;
+	vertical-align: bottom;
+	border-right: 2px solid #31d5c3;
+	animation: studio-typewriter 5.5s steps(68, end) .5s 1 both, studio-caret .75s step-end infinite;
+}
+#studio-intro .intro-typewriter a {
+	color: #31d5c3;
+	border-bottom-color: rgba(49,213,195,.45);
+}
+@keyframes studio-typewriter {
+	from { max-width: 0; }
+	to { max-width: 100%; }
+}
+@keyframes studio-caret {
+	from, to { border-color: transparent; }
+	50% { border-color: #31d5c3; }
+}
+@media (prefers-reduced-motion: reduce) {
+	#studio-intro .intro-typewriter { animation: none; border-right: 0; }
+}
+@media screen and (max-width: 480px) {
+	#studio-intro .intro-archicad-line { font-size: .68rem; }
+	#studio-intro .intro-typewriter { white-space: normal; animation: none; border-right: 0; }
+}
