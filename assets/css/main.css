@@ -2214,3 +2214,61 @@ input, select, textarea {
 	#studio-intro .intro-specialties { gap: .5rem .8rem; font-size: .6rem; }
 	#studio-intro .intro-specialties span + span:before { margin-right: .8rem; }
 }
+
+
+/* Studio navigation and layout refinement */
+body { padding: 4.25em 0 0 !important; }
+#header {
+	top: 0 !important;
+	bottom: auto !important;
+	height: 4.25em !important;
+	padding: 0 clamp(1rem, 4vw, 3.5rem) !important;
+	background: rgba(15, 19, 25, .96) !important;
+	border-bottom: 1px solid rgba(255,255,255,.1);
+	backdrop-filter: blur(14px);
+	-webkit-backdrop-filter: blur(14px);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	line-height: normal !important;
+}
+body.is-preload #header { transform: none !important; }
+#header .studio-brand {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: .12rem;
+	border: 0;
+	color: #fff;
+	line-height: 1;
+	text-decoration: none;
+}
+#header .studio-brand-name { font-size: 1.05rem; font-weight: 700; letter-spacing: .13em; }
+#header .studio-brand-subtitle { color: #31d5c3; font-size: .62rem; font-weight: 600; letter-spacing: .38em; }
+#header nav { position: static !important; margin-left: auto; }
+#header nav > ul { display: flex; align-items: center; gap: clamp(.35rem, 1.5vw, 1.5rem); }
+#header nav > ul > li a {
+	padding: .7rem .45rem !important;
+	color: rgba(255,255,255,.82) !important;
+	font-size: .72rem;
+	font-weight: 600;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+}
+#header nav > ul > li a:hover { color: #31d5c3 !important; }
+#studio-intro .intro-actions a.intro-secondary { background: rgba(255,255,255,.04); }
+#studio-intro { min-height: min(34rem, calc(100vh - 4.25rem)); }
+@media screen and (max-width: 736px) {
+	body { padding: 4rem 0 0 !important; }
+	#header { height: 4rem !important; padding: 0 1rem !important; }
+	#header .studio-brand-name { font-size: .78rem; }
+	#header .studio-brand-subtitle { font-size: .52rem; }
+	#header nav > ul { gap: .25rem; }
+	#header nav > ul > li a { padding: .6rem .35rem !important; font-size: .62rem; letter-spacing: .06em; }
+	#studio-intro { min-height: 29rem; }
+}
+@media screen and (max-width: 420px) {
+	#header { padding: 0 .65rem !important; }
+	#header .studio-brand-name { font-size: .68rem; }
+	#header nav > ul > li a { padding: .55rem .25rem !important; font-size: .56rem; }
+}
