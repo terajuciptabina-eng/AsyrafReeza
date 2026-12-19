@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Asyraf Reeza Studio",
+  "short_name": "Asyraf Studio",
+  "description": "Asyraf Reeza Studio web application",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#242629",
+  "theme_color": "#242629",
+  "icons": [
+    {
+      "src": "/app-icons/asyrafreeza-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icons/asyrafreeza-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/app-icons/asyrafreeza-adaptive-foreground.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
