@@ -2869,3 +2869,14 @@ body { padding-bottom: 4.4rem !important; }
 	#footer .about-products .about-product-list { grid-template-columns: minmax(0, 1fr); }
 	#footer .about-products .about-product { max-width: 100%; min-height: 0; }
 }
+
+
+/* Balance the final row of the eight-card product grid */
+@media screen and (min-width: 981px) {
+  #footer .about-products .about-product:nth-child(7) { grid-column: 2; }
+  #footer .about-products .about-product:nth-child(8) { grid-column: 3; }
+}
+@media screen and (max-width: 980px) {
+  #footer .about-products .about-product:nth-child(7),
+  #footer .about-products .about-product:nth-child(8) { grid-column: auto; }
+}
