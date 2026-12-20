@@ -1,0 +1,10 @@
+name = "asyrafreeza-contact"
+main = "src/index.js"
+compatibility_date = "2026-12-20"
+
+[observability]
+enabled = true
+
+[[routes]]
+pattern = "contact-api.asyrafreeza.hellogomogie.com"
+custom_domain = true
