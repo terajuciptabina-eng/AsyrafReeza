@@ -18,9 +18,12 @@ function response(data, status, origin = ALLOWED_ORIGIN) {
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    if (origin !== ALLOWED_ORIGIN) return response({ ok: false, error: "Origin not allowed." }, 403);
 
+    // Handle browser CORS preflight before validating the actual request.
     if (request.method === "OPTIONS") {
+      if (origin !== ALLOWED_ORIGIN) {
+        return new Response(null, { status: 403, headers: { "Vary": "Origin" } });
+      }
       return new Response(null, {
         status: 204,
         headers: {
@@ -32,6 +35,16 @@ export default {
         }
       });
     }
+
+    // Public health check for verifying DNS and Worker reachability.
+    if (request.method === "GET" && !origin) {
+      return new Response(JSON.stringify({ ok: true, service: "asyrafreeza-contact" }), {
+        status: 200,
+        headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+      });
+    }
+
+    if (origin !== ALLOWED_ORIGIN) return response({ ok: false, error: "Origin not allowed." }, 403);
     if (request.method !== "POST") return response({ ok: false, error: "Method not allowed." }, 405);
 
     const contentType = request.headers.get("Content-Type") || "";
