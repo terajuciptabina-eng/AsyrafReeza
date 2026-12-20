@@ -31,3 +31,21 @@ jobs:
           npx --yes wrangler deploy
           printf '%s' "$RESEND_API_KEY" | npx --yes wrangler secret put RESEND_API_KEY
           printf '%s' "$CONTACT_FROM_EMAIL" | npx --yes wrangler secret put FROM_EMAIL
+
+      - name: Verify workers.dev health and CORS
+        run: |
+          set -e
+          for attempt in 1 2 3 4 5; do
+            if curl --fail --silent --show-error https://asyrafreeza-contact.terajuciptabina.workers.dev/ -o /tmp/contact-health.json; then
+              break
+            fi
+            sleep 5
+          done
+          grep -q '"ok":true' /tmp/contact-health.json
+          curl --fail --silent --show-error -D /tmp/contact-preflight.headers -o /dev/null -X OPTIONS \
+            -H 'Origin: https://asyrafreeza.hellogomogie.com' \
+            -H 'Access-Control-Request-Method: POST' \
+            -H 'Access-Control-Request-Headers: content-type' \
+            https://asyrafreeza-contact.terajuciptabina.workers.dev/
+          grep -qi 'access-control-allow-origin: https://asyrafreeza.hellogomogie.com' /tmp/contact-preflight.headers
+          echo "Worker health and CORS preflight verified."
