@@ -23,7 +23,8 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CONTACT_FROM_EMAIL: ${{ vars.CONTACT_FROM_EMAIL || 'website@hellogomogie.com' }}
         run: |
           npx --yes wrangler deploy
           printf '%s' "${{ secrets.RESEND_API_KEY }}" | npx --yes wrangler secret put RESEND_API_KEY
-          printf '%s' "${{ vars.CONTACT_FROM_EMAIL }}" | npx --yes wrangler secret put FROM_EMAIL
+          printf '%s' "$CONTACT_FROM_EMAIL" | npx --yes wrangler secret put FROM_EMAIL
