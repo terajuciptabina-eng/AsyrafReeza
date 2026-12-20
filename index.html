@@ -531,13 +531,15 @@
 									<h3>Let's start a conversation.</h3>
 									<p>For project enquiries, collaborations or professional connections.</p>
 									<p class="about-email">Email: <a href="mailto:asyrafreeza@hellogomogie.com">asyrafreeza@hellogomogie.com</a></p>
-									<form method="post" action="https://formspree.io/mdownyej">
+									<form id="contact-form">
 										<div class="fields">
-											<div class="field half"><input type="text" name="name" id="name" placeholder="Name" required /></div>
-											<div class="field half"><input type="email" name="email" id="email" placeholder="Email" required /></div>
-											<div class="field"><textarea name="message" id="message" rows="4" placeholder="Tell me about your enquiry" required></textarea></div>
+											<div class="field half"><input type="text" name="name" id="name" placeholder="Name" maxlength="120" autocomplete="name" required /></div>
+											<div class="field half"><input type="email" name="email" id="email" placeholder="Email" maxlength="254" autocomplete="email" required /></div>
+											<div class="field"><textarea name="message" id="message" rows="4" maxlength="6000" placeholder="Tell me about your enquiry" required></textarea></div>
+											<div class="field" style="position:absolute;left:-10000px" aria-hidden="true"><label for="company_website">Leave this field empty</label><input type="text" name="company_website" id="company_website" tabindex="-1" autocomplete="off" /></div>
 										</div>
-										<ul class="actions"><li><input type="submit" value="Send enquiry" class="primary" /></li></ul>
+										<p id="contact-status" role="status" aria-live="polite"></p>
+										<ul class="actions"><li><input id="contact-submit" type="submit" value="Send enquiry" class="primary" /></li></ul>
 									</form>
 									<div class="about-socials">
 										<a href="https://www.linkedin.com/in/mohd-asyraf-reeza-mohd-rasli-705b25115/" target="_blank" rel="noopener">LinkedIn</a>
